@@ -1,0 +1,17 @@
+{
+  "REL30": {
+    "name": "Reliance Industries 8.5% 2030",
+    "isin": "INE002A08509",
+    "address": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+  },
+  "TAT28": {
+    "name": "Tata Steel 7.8% 2028",
+    "isin": "INE020B08AM8",
+    "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9"
+  },
+  "HDF29": {
+    "name": "HDFC Bank 8.0% 2029",
+    "isin": "INE115A07564",
+    "address": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9"
+  }
+}

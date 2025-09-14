@@ -1,0 +1,175 @@
+/* 1. Global Variables */
+:root {
+  --font-family-base: 'Inter', sans-serif;
+  
+  --color-primary: #1A237E; /* Deep Navy */
+  --color-primary-light: #C5CAE9;
+  --color-accent: #00796B;   /* Teal */
+  
+  --color-background: #F5F7FA;
+  --color-surface: #FFFFFF; /* For cards, modals etc. */
+  
+  --color-text-primary: #212121;
+  --color-text-secondary: #757575;
+  
+  --color-border: #E0E0E0;
+  --color-success: #4CAF50;
+  --color-danger: #E53935;
+  --color-warning: #FFA000;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+  --border-radius: 8px;
+  --spacing-unit: 1rem;
+}
+
+/* 2. Global Resets and Body Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
+  line-height: 1.6;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+  padding: calc(var(--spacing-unit) * 1.5);
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 3. Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-bottom: var(--spacing-unit);
+}
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.25rem; }
+a { color: var(--color-accent); text-decoration: none; }
+
+/* 4. Base Component Styles */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: calc(var(--spacing-unit) * 1.5);
+  box-shadow: var(--shadow-sm);
+  width: 100%;
+}
+
+button, .btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--border-radius);
+  background-color: var(--color-primary);
+  color: white;
+  font-family: var(--font-family-base);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #283593; /* Darker Navy */
+}
+
+button:active, .btn:active {
+  transform: scale(0.98);
+}
+
+button:disabled, .btn:disabled {
+  background-color: #9FA8DA; /* Lighter disabled Navy */
+  cursor: not-allowed;
+}
+
+button.btn-danger, .btn.btn-danger { background-color: var(--color-danger); }
+button.btn-danger:hover, .btn.btn-danger:hover { background-color: #D32F2F; }
+
+button.btn-success, .btn.btn-success { background-color: var(--color-success); }
+button.btn-success:hover, .btn.btn-success:hover { background-color: #388E3C; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--spacing-unit);
+}
+
+th, td {
+  padding: var(--spacing-unit);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+thead th {
+  background-color: #F5F7FA;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F5F7FA;
+}
+
+tbody tr:hover {
+  background-color: var(--color-primary-light);
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-family: var(--font-family-base);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary-light);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-unit);
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-secondary);
+}
+
+.text-success { color: var(--color-success); font-weight: 600; }
+.text-danger { color: var(--color-danger); font-weight: 600; }
+.text-warning { color: var(--color-warning); font-weight: 600; }
+.text-neutral { color: var(--color-text-secondary); }
